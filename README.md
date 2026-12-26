@@ -7,7 +7,7 @@
 
 > **Disclaimer:** I do not work at Amul / GCMMF. This is NOT an official Amul recommendation. This is a learning simulation to practice how a senior data analyst thinks, evaluates evidence, and advises stakeholders.
 
-**Author:** [Your Name] | [Your LinkedIn] | [Your Portfolio]
+**Author:** [DHRUV CHAUHAN R ] |
 **Research Date:** 26 December 2026
 **Scope:** Amul-branded packaged milk, India
 
